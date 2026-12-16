@@ -33,7 +33,7 @@ I'm an undergraduate building production-ready backend systems with **Django** &
 ## Where to find me
 
 - GitHub: [polan2wavii](https://github.com/polan2wavii)
-- Portfolio: [polan2wavii.github.io](https://polan2wavii.github.io)
+- LinkedIn: [Polan Riley](https://www.linkedin.com/in/polan-riley/)
 
 ---
 

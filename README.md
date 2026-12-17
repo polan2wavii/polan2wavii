@@ -18,6 +18,7 @@ I'm an undergraduate building production-ready backend systems with **Django** &
 | --- | --- | --- |
 | **Vault** | Zero-knowledge credential manager (DRF + React + client-side AES) | [View](https://github.com/polan2wavii/Vault) |
 | **HuddleEd** | Campus schedule planning & community app | [View](https://github.com/polan2wavii/HuddleEd) |
+| **Folio** | Private scholarship ledger. Add awards already found. It does not scrape sites, invent deadlines, or submit applications. | [View](https://github.com/polan2wavii/Folio) |
 | **Reading-Log** | Web app for tracking books you've read | [View](https://github.com/polan2wavii/Reading-Log) |
 
 ---
